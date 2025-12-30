@@ -1,0 +1,36 @@
+
+
+
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "test-ct"
+version = "0.0.1"
+description = "CT Wood Python project"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+keywords = ["sample", "setuptools", "development"]
+
+authors = [
+  { name = "Wei-Che Hsieh", email = "edison33364@gmail.com" }
+]
+maintainers = [
+  { name = "Wei-Che Hsieh", email = "edison33364@gmail.com" }
+]
+
+dependencies = [
+  "aider-chat",
+  "ipykernel",
+  "python-dotenv>=0.19.0",
+  'matplotlib',
+  'numpy',
+  'pandas',
+  'tqdm',
+  'scikit-learn',
+  'opencv-python',
+  'ezdxf',
+]
